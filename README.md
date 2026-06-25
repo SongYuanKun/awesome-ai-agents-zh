@@ -4,7 +4,7 @@
 > 
 > 📚 完整词条 / 每日动态 / 横向对比 → **[AI 智库 https://zhiku.songyuankun.top](https://zhiku.songyuankun.top)**　·　🤖 内容含 AI 辅助整理，每条附原文链接。
 
-本清单共收录 **53** 个实体，自动从 [AI 智库](https://zhiku.songyuankun.top) 同步。点击任意条目查看结构化词条（事实字段、版本时间线、关联动态）。
+本清单共收录 **53** 个实体，每日自动从 [AI 智库](https://zhiku.songyuankun.top) 同步。点击任意条目查看结构化词条（事实字段、版本时间线、关联动态）。
 
 ## 🔍 横向对比 / 选型
 
