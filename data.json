@@ -1,0 +1,759 @@
+[
+  {
+    "type": "model",
+    "name": "Claude 3 Opus",
+    "name_zh": "Claude 3 Opus",
+    "slug": "claude-3-opus",
+    "aliases": [],
+    "attributes": {
+      "能力": "通用",
+      "上下文": "200K",
+      "参数量": "未公开",
+      "开发方": "Anthropic",
+      "许可证": "商用闭源"
+    },
+    "description_zh": "Anthropic Claude 3 系列中的高能力档位，面向复杂分析与长文档任务。"
+  },
+  {
+    "type": "model",
+    "name": "Claude 3.5 Sonnet",
+    "name_zh": "Claude 3.5 Sonnet",
+    "slug": "claude-3-5-sonnet",
+    "aliases": [],
+    "attributes": {
+      "能力": "通用/编码",
+      "上下文": "200K",
+      "参数量": "未公开",
+      "开发方": "Anthropic",
+      "许可证": "商用闭源"
+    },
+    "description_zh": "Anthropic 的通用模型，在编码、推理与视觉理解上表现突出，兼顾速度与成本。"
+  },
+  {
+    "type": "model",
+    "name": "Command R+",
+    "name_zh": "Command R+",
+    "slug": "command-r-plus",
+    "aliases": [],
+    "attributes": {
+      "能力": "RAG/工具调用",
+      "上下文": "128K",
+      "参数量": "104B",
+      "开发方": "Cohere",
+      "许可证": "开放权重(CC-BY-NC)/API"
+    },
+    "description_zh": "Cohere 面向企业 RAG 与工具调用优化的模型，提供研究用开放权重与商用 API。"
+  },
+  {
+    "type": "model",
+    "name": "DeepSeek-V3",
+    "name_zh": "DeepSeek-V3",
+    "slug": "deepseek-v3",
+    "aliases": [],
+    "attributes": {
+      "能力": "通用",
+      "上下文": "128K",
+      "参数量": "671B(MoE)",
+      "开发方": "深度求索",
+      "许可证": "开放权重"
+    },
+    "description_zh": "深度求索的混合专家(MoE)大模型，以高性价比训练与开放权重著称，通用能力对标主流闭源模型。"
+  },
+  {
+    "type": "model",
+    "name": "Gemini 1.5 Pro",
+    "name_zh": "Gemini 1.5 Pro",
+    "slug": "gemini-1-5-pro",
+    "aliases": [],
+    "attributes": {
+      "能力": "长上下文多模态",
+      "上下文": "最高 2M",
+      "参数量": "未公开",
+      "开发方": "Google",
+      "许可证": "商用闭源"
+    },
+    "description_zh": "Google 的多模态模型，以超长上下文著称，可一次处理大量文档、音视频内容。"
+  },
+  {
+    "type": "model",
+    "name": "Gemma 2",
+    "name_zh": "Gemma 2",
+    "slug": "gemma-2",
+    "aliases": [],
+    "attributes": {
+      "能力": "通用",
+      "上下文": "8K",
+      "参数量": "2B/9B/27B",
+      "开发方": "Google",
+      "许可证": "开放权重(Gemma 许可)"
+    },
+    "description_zh": "Google 的轻量开放权重模型系列，与 Gemini 同源技术，面向本地与端侧部署。"
+  },
+  {
+    "type": "model",
+    "name": "GLM-4",
+    "name_zh": "GLM-4",
+    "slug": "glm-4",
+    "aliases": [
+      "ChatGLM"
+    ],
+    "attributes": {
+      "能力": "通用/中文",
+      "上下文": "128K",
+      "参数量": "含开源版",
+      "开发方": "智谱AI",
+      "许可证": "开放权重(部分)"
+    },
+    "description_zh": "智谱 AI 的 GLM 系列大模型，中文场景表现强，提供部分开源权重与商用 API。"
+  },
+  {
+    "type": "model",
+    "name": "GPT-4o",
+    "name_zh": "GPT-4o",
+    "slug": "gpt-4o",
+    "aliases": [],
+    "attributes": {
+      "能力": "多模态",
+      "上下文": "128K",
+      "参数量": "未公开",
+      "开发方": "OpenAI",
+      "许可证": "商用闭源"
+    },
+    "description_zh": "OpenAI 的多模态旗舰模型，统一处理文本、图像与音频，强调低延迟的实时交互。"
+  },
+  {
+    "type": "model",
+    "name": "Grok-2",
+    "name_zh": "Grok-2",
+    "slug": "grok-2",
+    "aliases": [],
+    "attributes": {
+      "能力": "通用",
+      "上下文": "128K",
+      "参数量": "未公开",
+      "开发方": "xAI",
+      "许可证": "商用闭源"
+    },
+    "description_zh": "xAI 的对话大模型，集成于 X 平台，强调实时信息与较少限制的问答风格。"
+  },
+  {
+    "type": "model",
+    "name": "Llama 3.1",
+    "name_zh": "Llama 3.1",
+    "slug": "llama-3-1",
+    "aliases": [
+      "Llama3.1"
+    ],
+    "attributes": {
+      "能力": "通用",
+      "上下文": "128K",
+      "参数量": "8B/70B/405B",
+      "开发方": "Meta",
+      "许可证": "开放权重(社区许可)"
+    },
+    "description_zh": "Meta 的开放权重模型系列，提供 8B 到 405B 多档位，是开源生态广泛采用的基座之一。"
+  },
+  {
+    "type": "model",
+    "name": "Mistral Large 2",
+    "name_zh": "Mistral Large 2",
+    "slug": "mistral-large-2",
+    "aliases": [],
+    "attributes": {
+      "能力": "通用/多语言",
+      "上下文": "128K",
+      "参数量": "123B",
+      "开发方": "Mistral AI",
+      "许可证": "研究许可/开放权重"
+    },
+    "description_zh": "Mistral AI 的旗舰模型，强调多语言与代码能力，权重以研究许可形式开放。"
+  },
+  {
+    "type": "model",
+    "name": "OpenAI o1",
+    "name_zh": "OpenAI o1",
+    "slug": "openai-o1",
+    "aliases": [],
+    "attributes": {
+      "能力": "推理",
+      "上下文": "128K",
+      "参数量": "未公开",
+      "开发方": "OpenAI",
+      "许可证": "商用闭源"
+    },
+    "description_zh": "OpenAI 的推理系列模型，回答前进行更长的内部思考，擅长数学、代码与复杂推理。"
+  },
+  {
+    "type": "model",
+    "name": "Phi-3",
+    "name_zh": "Phi-3",
+    "slug": "phi-3",
+    "aliases": [],
+    "attributes": {
+      "能力": "小模型",
+      "上下文": "4K–128K",
+      "参数量": "3.8B–14B",
+      "开发方": "Microsoft",
+      "许可证": "MIT"
+    },
+    "description_zh": "微软的小语言模型系列，以高质量合成数据训练，在小参数量下追求强推理能力。"
+  },
+  {
+    "type": "model",
+    "name": "Qwen2.5",
+    "name_zh": "通义千问 2.5",
+    "slug": "qwen2-5",
+    "aliases": [
+      "Qwen",
+      "通义千问"
+    ],
+    "attributes": {
+      "能力": "通用/多语言",
+      "上下文": "128K",
+      "参数量": "0.5B–72B",
+      "开发方": "阿里巴巴",
+      "许可证": "Apache-2.0(部分)"
+    },
+    "description_zh": "阿里巴巴通义千问开源系列，覆盖从小到大的多档位，多数尺寸以 Apache-2.0 开放，中文与代码能力强。"
+  },
+  {
+    "type": "tool",
+    "name": "ChatGPT",
+    "name_zh": "ChatGPT",
+    "slug": "chatgpt",
+    "aliases": [],
+    "attributes": {
+      "定位": "对话式 AI 助手",
+      "开发方": "OpenAI",
+      "许可证": "商用闭源"
+    },
+    "description_zh": "OpenAI 的对话式 AI 产品，支持多模态、工具与自定义 GPT，是生成式 AI 的标志性应用。"
+  },
+  {
+    "type": "tool",
+    "name": "Chroma",
+    "name_zh": "Chroma",
+    "slug": "chroma",
+    "aliases": [],
+    "attributes": {
+      "定位": "向量数据库",
+      "部署": "自托管",
+      "开发方": "Chroma",
+      "许可证": "Apache-2.0"
+    },
+    "description_zh": "轻量开源向量数据库，API 简洁，常用于本地原型与中小规模 RAG。"
+  },
+  {
+    "type": "tool",
+    "name": "Claude",
+    "name_zh": "Claude",
+    "slug": "claude",
+    "aliases": [],
+    "attributes": {
+      "定位": "对话式 AI 助手",
+      "开发方": "Anthropic",
+      "许可证": "商用闭源"
+    },
+    "description_zh": "Anthropic 的对话式 AI 产品，擅长长文档、编码与分析，提供 Artifacts 等交互能力。"
+  },
+  {
+    "type": "tool",
+    "name": "Continue",
+    "name_zh": "Continue",
+    "slug": "continue",
+    "aliases": [],
+    "attributes": {
+      "定位": "开源 AI 编码助手",
+      "开发方": "Continue",
+      "许可证": "Apache-2.0"
+    },
+    "description_zh": "开源的 IDE AI 助手，可接入任意模型，提供补全、对话与自定义工作流，强调可控与自托管。"
+  },
+  {
+    "type": "tool",
+    "name": "Cursor",
+    "name_zh": "Cursor",
+    "slug": "cursor",
+    "aliases": [],
+    "attributes": {
+      "定位": "AI 代码编辑器",
+      "开发方": "Anysphere",
+      "许可证": "商用闭源"
+    },
+    "description_zh": "深度集成 AI 的代码编辑器，支持基于代码库的对话、补全与多文件编辑，广受开发者欢迎。"
+  },
+  {
+    "type": "tool",
+    "name": "Devin",
+    "name_zh": "Devin",
+    "slug": "devin",
+    "aliases": [],
+    "attributes": {
+      "定位": "AI 软件工程师",
+      "开发方": "Cognition",
+      "许可证": "商用闭源"
+    },
+    "description_zh": "Cognition 推出的自主软件工程 Agent，宣称能端到端完成规划、编码与调试任务。"
+  },
+  {
+    "type": "tool",
+    "name": "Dify",
+    "name_zh": "Dify",
+    "slug": "dify",
+    "aliases": [],
+    "attributes": {
+      "场景": "LLM 应用编排",
+      "部署": "自托管/云",
+      "许可证": "开源"
+    },
+    "description_zh": "开源 LLM 应用开发平台，可视化编排 RAG、Agent 与工作流，自带可观测与多模型接入。"
+  },
+  {
+    "type": "tool",
+    "name": "GitHub Copilot",
+    "name_zh": "GitHub Copilot",
+    "slug": "github-copilot",
+    "aliases": [],
+    "attributes": {
+      "定位": "AI 代码补全",
+      "开发方": "GitHub(微软)",
+      "许可证": "商用闭源"
+    },
+    "description_zh": "GitHub 的 AI 编程助手，提供代码补全、对话与命令行辅助，是最早规模化的编码 Copilot。"
+  },
+  {
+    "type": "tool",
+    "name": "Milvus",
+    "name_zh": "Milvus",
+    "slug": "milvus",
+    "aliases": [],
+    "attributes": {
+      "定位": "向量数据库",
+      "部署": "自托管/云",
+      "开发方": "Zilliz",
+      "许可证": "Apache-2.0"
+    },
+    "description_zh": "面向海量向量的开源数据库，分布式架构支持十亿级向量检索，由 Zilliz 主导。"
+  },
+  {
+    "type": "tool",
+    "name": "Ollama",
+    "name_zh": "Ollama",
+    "slug": "ollama",
+    "aliases": [],
+    "attributes": {
+      "定位": "本地大模型运行工具",
+      "开发方": "Ollama",
+      "许可证": "MIT"
+    },
+    "description_zh": "在本地一键运行开源大模型的工具，封装模型拉取、量化与本地 API，降低本地推理门槛。"
+  },
+  {
+    "type": "tool",
+    "name": "Perplexity",
+    "name_zh": "Perplexity",
+    "slug": "perplexity",
+    "aliases": [],
+    "attributes": {
+      "定位": "AI 搜索引擎",
+      "开发方": "Perplexity AI",
+      "许可证": "商用闭源"
+    },
+    "description_zh": "以「带引用的回答」为核心的 AI 搜索产品，把检索与 LLM 总结结合，强调可溯源。"
+  },
+  {
+    "type": "tool",
+    "name": "Pinecone",
+    "name_zh": "Pinecone",
+    "slug": "pinecone",
+    "aliases": [],
+    "attributes": {
+      "定位": "向量数据库",
+      "部署": "托管",
+      "开发方": "Pinecone",
+      "许可证": "商用闭源"
+    },
+    "description_zh": "托管式向量数据库，主打开箱即用与弹性扩展，是 RAG 场景常用的商用方案。"
+  },
+  {
+    "type": "tool",
+    "name": "Qdrant",
+    "name_zh": "Qdrant",
+    "slug": "qdrant",
+    "aliases": [],
+    "attributes": {
+      "定位": "向量数据库",
+      "部署": "自托管/云",
+      "开发方": "Qdrant",
+      "许可证": "Apache-2.0"
+    },
+    "description_zh": "Rust 编写的开源向量数据库，强调性能与过滤检索，支持自托管与托管云。"
+  },
+  {
+    "type": "tool",
+    "name": "v0",
+    "name_zh": "v0",
+    "slug": "v0",
+    "aliases": [],
+    "attributes": {
+      "定位": "UI 生成工具",
+      "开发方": "Vercel",
+      "许可证": "商用闭源"
+    },
+    "description_zh": "Vercel 的生成式 UI 工具，从自然语言或截图生成可用的前端组件代码。"
+  },
+  {
+    "type": "tool",
+    "name": "vLLM",
+    "name_zh": "vLLM",
+    "slug": "vllm",
+    "aliases": [],
+    "attributes": {
+      "定位": "高吞吐推理引擎",
+      "开发方": "vLLM 社区",
+      "许可证": "Apache-2.0"
+    },
+    "description_zh": "高吞吐 LLM 推理与服务引擎，以 PagedAttention 提升显存利用与并发，广泛用于生产部署。"
+  },
+  {
+    "type": "tool",
+    "name": "Weaviate",
+    "name_zh": "Weaviate",
+    "slug": "weaviate",
+    "aliases": [],
+    "attributes": {
+      "定位": "向量数据库",
+      "部署": "自托管/云",
+      "开发方": "Weaviate",
+      "许可证": "BSD-3"
+    },
+    "description_zh": "开源向量数据库，内置向量化模块与混合检索，支持自托管与托管云。"
+  },
+  {
+    "type": "framework",
+    "name": "AutoGen",
+    "name_zh": "AutoGen",
+    "slug": "autogen",
+    "aliases": [],
+    "attributes": {
+      "定位": "多智能体对话编排",
+      "主语言": "Python",
+      "开发方": "Microsoft",
+      "许可证": "MIT"
+    },
+    "description_zh": "微软开源的多智能体框架，以可对话的 Agent 为核心，支持多 Agent 协作与人在环、代码执行。"
+  },
+  {
+    "type": "framework",
+    "name": "CrewAI",
+    "name_zh": "CrewAI",
+    "slug": "crewai",
+    "aliases": [],
+    "attributes": {
+      "定位": "角色化多智能体协作",
+      "主语言": "Python",
+      "开发方": "CrewAI",
+      "许可证": "MIT"
+    },
+    "description_zh": "以「角色 + 任务 + 协作」组织多智能体的框架，强调像团队一样分工完成复杂任务。"
+  },
+  {
+    "type": "framework",
+    "name": "DSPy",
+    "name_zh": "DSPy",
+    "slug": "dspy",
+    "aliases": [],
+    "attributes": {
+      "定位": "声明式 LLM 编程与提示优化",
+      "主语言": "Python",
+      "开发方": "Stanford NLP",
+      "许可证": "MIT"
+    },
+    "description_zh": "声明式 LLM 编程框架，把提示工程转为可编译优化的模块与指标，自动搜索更优提示与权重。"
+  },
+  {
+    "type": "framework",
+    "name": "Haystack",
+    "name_zh": "Haystack",
+    "slug": "haystack",
+    "aliases": [],
+    "attributes": {
+      "定位": "RAG 与搜索框架",
+      "主语言": "Python",
+      "开发方": "deepset",
+      "许可证": "Apache-2.0"
+    },
+    "description_zh": "deepset 开源的可组合 RAG 与搜索框架，以 Pipeline 串联检索、生成与评估组件。"
+  },
+  {
+    "type": "framework",
+    "name": "LangChain",
+    "name_zh": "LangChain",
+    "slug": "langchain",
+    "aliases": [
+      "langchain"
+    ],
+    "attributes": {
+      "定位": "LLM 应用开发框架",
+      "主语言": "Python/JS",
+      "开发方": "LangChain",
+      "许可证": "MIT"
+    },
+    "description_zh": "LLM 应用开发框架，提供链、提示、记忆与工具调用等抽象，生态丰富，是早期最主流的 LLM 编排库。"
+  },
+  {
+    "type": "framework",
+    "name": "LangGraph",
+    "name_zh": "LangGraph",
+    "slug": "langgraph",
+    "aliases": [],
+    "attributes": {
+      "定位": "有状态多智能体编排",
+      "主语言": "Python/JS",
+      "开发方": "LangChain",
+      "许可证": "MIT"
+    },
+    "description_zh": "LangChain 推出的有状态多智能体编排框架，用图结构定义 Agent 工作流，支持循环、分支与人在环。"
+  },
+  {
+    "type": "framework",
+    "name": "LlamaIndex",
+    "name_zh": "LlamaIndex",
+    "slug": "llamaindex",
+    "aliases": [
+      "GPT Index"
+    ],
+    "attributes": {
+      "定位": "面向 RAG 的数据框架",
+      "主语言": "Python",
+      "开发方": "LlamaIndex",
+      "许可证": "MIT"
+    },
+    "description_zh": "面向检索增强生成的数据框架，擅长把外部数据接入 LLM，提供索引、检索与查询引擎抽象。"
+  },
+  {
+    "type": "framework",
+    "name": "MetaGPT",
+    "name_zh": "MetaGPT",
+    "slug": "metagpt",
+    "aliases": [],
+    "attributes": {
+      "定位": "多智能体软件公司",
+      "主语言": "Python",
+      "开发方": "DeepWisdom",
+      "许可证": "MIT"
+    },
+    "description_zh": "把软件开发流程编码为多智能体协作的框架，模拟产品、架构、工程等角色协同产出。"
+  },
+  {
+    "type": "framework",
+    "name": "OpenAI Agents SDK",
+    "name_zh": "OpenAI Agents SDK",
+    "slug": "openai-agents-sdk",
+    "aliases": [
+      "Swarm"
+    ],
+    "attributes": {
+      "定位": "官方智能体编排 SDK",
+      "主语言": "Python",
+      "开发方": "OpenAI",
+      "许可证": "MIT"
+    },
+    "description_zh": "OpenAI 官方的智能体编排 SDK，提供 Agent、交接与护栏等原语，前身为实验项目 Swarm。"
+  },
+  {
+    "type": "framework",
+    "name": "Pydantic AI",
+    "name_zh": "Pydantic AI",
+    "slug": "pydantic-ai",
+    "aliases": [],
+    "attributes": {
+      "定位": "类型安全 Agent 框架",
+      "主语言": "Python",
+      "开发方": "Pydantic",
+      "许可证": "MIT"
+    },
+    "description_zh": "由 Pydantic 团队推出的 Agent 框架，借类型系统约束模型输出，强调结构化与可靠性。"
+  },
+  {
+    "type": "framework",
+    "name": "Semantic Kernel",
+    "name_zh": "Semantic Kernel",
+    "slug": "semantic-kernel",
+    "aliases": [
+      "SK"
+    ],
+    "attributes": {
+      "定位": "LLM 编排 SDK",
+      "主语言": "C#/Python/Java",
+      "开发方": "Microsoft",
+      "许可证": "MIT"
+    },
+    "description_zh": "微软的 LLM 编排 SDK，面向企业与多语言，将提示、插件与规划器组合进现有应用。"
+  },
+  {
+    "type": "framework",
+    "name": "smolagents",
+    "name_zh": "smolagents",
+    "slug": "smolagents",
+    "aliases": [],
+    "attributes": {
+      "定位": "轻量代码型智能体",
+      "主语言": "Python",
+      "开发方": "Hugging Face",
+      "许可证": "Apache-2.0"
+    },
+    "description_zh": "Hugging Face 推出的轻量级 Agent 库，主打让模型直接写并执行代码来完成任务。"
+  },
+  {
+    "type": "company",
+    "name": "Anthropic",
+    "name_zh": "Anthropic",
+    "slug": "anthropic",
+    "aliases": [],
+    "attributes": {
+      "类型": "AI 安全公司",
+      "代表产品": "Claude",
+      "国家/地区": "美国"
+    },
+    "description_zh": "美国 AI 公司，以 AI 安全为核心理念，开发 Claude 系列模型与助手。"
+  },
+  {
+    "type": "company",
+    "name": "Cohere",
+    "name_zh": "Cohere",
+    "slug": "cohere",
+    "aliases": [],
+    "attributes": {
+      "类型": "企业 LLM",
+      "代表产品": "Command",
+      "国家/地区": "加拿大"
+    },
+    "description_zh": "加拿大 AI 公司，专注企业级 LLM 与检索，主打 Command 系列与嵌入/重排模型。"
+  },
+  {
+    "type": "company",
+    "name": "Google DeepMind",
+    "name_zh": "Google DeepMind",
+    "slug": "google-deepmind",
+    "aliases": [],
+    "attributes": {
+      "类型": "AI 研究机构",
+      "代表产品": "Gemini",
+      "国家/地区": "美国/英国"
+    },
+    "description_zh": "Google 旗下 AI 研究机构，开发 Gemini 系列模型，长期深耕基础研究。"
+  },
+  {
+    "type": "company",
+    "name": "Hugging Face",
+    "name_zh": "Hugging Face",
+    "slug": "hugging-face",
+    "aliases": [],
+    "attributes": {
+      "类型": "模型社区与平台",
+      "代表产品": "Hub / Transformers",
+      "国家/地区": "美国/法国"
+    },
+    "description_zh": "开源 AI 社区与平台，托管海量模型与数据集，Transformers 等库是事实标准工具。"
+  },
+  {
+    "type": "company",
+    "name": "Meta AI",
+    "name_zh": "Meta AI",
+    "slug": "meta-ai",
+    "aliases": [],
+    "attributes": {
+      "类型": "AI 研究部门",
+      "代表产品": "Llama",
+      "国家/地区": "美国"
+    },
+    "description_zh": "Meta 的 AI 部门，以开放权重的 Llama 系列推动开源大模型生态。"
+  },
+  {
+    "type": "company",
+    "name": "Mistral AI",
+    "name_zh": "Mistral AI",
+    "slug": "mistral-ai",
+    "aliases": [],
+    "attributes": {
+      "类型": "开放权重模型公司",
+      "代表产品": "Mistral 系列",
+      "国家/地区": "法国"
+    },
+    "description_zh": "法国 AI 公司，以高效率的开放权重模型在欧洲与开源社区获得广泛关注。"
+  },
+  {
+    "type": "company",
+    "name": "OpenAI",
+    "name_zh": "OpenAI",
+    "slug": "openai",
+    "aliases": [],
+    "attributes": {
+      "类型": "AI 实验室",
+      "代表产品": "ChatGPT / GPT",
+      "国家/地区": "美国"
+    },
+    "description_zh": "美国 AI 公司，ChatGPT 与 GPT 系列的开发方，推动了本轮生成式 AI 浪潮。"
+  },
+  {
+    "type": "company",
+    "name": "xAI",
+    "name_zh": "xAI",
+    "slug": "xai",
+    "aliases": [],
+    "attributes": {
+      "类型": "AI 公司",
+      "代表产品": "Grok",
+      "国家/地区": "美国"
+    },
+    "description_zh": "马斯克创立的 AI 公司，开发 Grok 模型并与 X 平台深度集成。"
+  },
+  {
+    "type": "company",
+    "name": "智谱AI",
+    "name_zh": "智谱AI",
+    "slug": "zhipu-ai",
+    "aliases": [
+      "Zhipu",
+      "GLM"
+    ],
+    "attributes": {
+      "类型": "大模型公司",
+      "代表产品": "GLM / ChatGLM",
+      "国家/地区": "中国"
+    },
+    "description_zh": "中国大模型公司，源于清华技术成果，开发 GLM 系列模型与开源版本。"
+  },
+  {
+    "type": "company",
+    "name": "深度求索 DeepSeek",
+    "name_zh": "深度求索",
+    "slug": "deepseek",
+    "aliases": [
+      "DeepSeek"
+    ],
+    "attributes": {
+      "类型": "开源模型公司",
+      "代表产品": "DeepSeek 系列",
+      "国家/地区": "中国"
+    },
+    "description_zh": "中国 AI 公司，以高性价比训练与开放权重的 DeepSeek 系列模型受到全球关注。"
+  },
+  {
+    "type": "company",
+    "name": "阿里巴巴通义",
+    "name_zh": "阿里巴巴通义",
+    "slug": "alibaba-tongyi",
+    "aliases": [
+      "Qwen",
+      "通义"
+    ],
+    "attributes": {
+      "类型": "大模型团队",
+      "代表产品": "通义千问 Qwen",
+      "国家/地区": "中国"
+    },
+    "description_zh": "阿里巴巴的大模型团队，开发并开源通义千问 Qwen 系列，开源生态影响力大。"
+  }
+]
