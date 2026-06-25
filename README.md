@@ -1,5 +1,9 @@
 # awesome-ai-agents-zh
 
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+![entities](https://img.shields.io/badge/entities-53-blue)
+![sync](https://img.shields.io/badge/updated-daily-brightgreen)
+
 > AI Agent / 大模型生态的**中文结构化情报库**：模型 · 工具 · 框架 · 公司，可检索、可对比、**自动追更**。
 > 
 > 📚 完整词条 / 每日动态 / 横向对比 → **[AI 智库 https://zhiku.songyuankun.top](https://zhiku.songyuankun.top)**　·　🤖 内容含 AI 辅助整理，每条附原文链接。
@@ -84,6 +88,13 @@
 - **[智谱AI](https://zhiku.songyuankun.top/e/zhipu-ai)** — 中国大模型公司，源于清华技术成果，开发 GLM 系列模型与开源版本。
 - **[深度求索 (深度求索 DeepSeek)](https://zhiku.songyuankun.top/e/deepseek)** — 中国 AI 公司，以高性价比训练与开放权重的 DeepSeek 系列模型受到全球关注。
 - **[阿里巴巴通义](https://zhiku.songyuankun.top/e/alibaba-tongyi)** — 阿里巴巴的大模型团队，开发并开源通义千问 Qwen 系列，开源生态影响力大。
+
+## ⭐ Star & 分享
+
+如果这份清单对你有用，欢迎 **Star** 本仓库并分享给在做 Agent / LLM 选型的朋友。
+- 完整站点：[AI 智库](https://zhiku.songyuankun.top)
+- 今日动态摘要：[https://zhiku.songyuankun.top/daily](https://zhiku.songyuankun.top/daily)（适合一键转发）
+- RSS：[https://zhiku.songyuankun.top/feed.xml](https://zhiku.songyuankun.top/feed.xml)
 
 ## 数据来源与许可
 
