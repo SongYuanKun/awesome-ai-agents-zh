@@ -61,6 +61,22 @@
   },
   {
     "type": "model",
+    "name": "DreamForge-World 0.1",
+    "name_zh": "DreamForge-World 0.1 世界模型",
+    "slug": "dreamforge-world-01",
+    "aliases": [
+      "DreamForge-World 0.1 Preview: A Low-Compute Real-Time Controllable World Model"
+    ],
+    "attributes": {
+      "category": "model",
+      "confidence": "medium",
+      "reviewed_by": "codex-current-session",
+      "source_candidate_name": "DreamForge-World 0.1 Preview: A Low-Compute Real-Time Controllable World Model"
+    },
+    "description_zh": "DreamForge-World 0.1 是一个低算力实时可控 world model 预览版候选，适合跟踪世界模型与可控生成方向。"
+  },
+  {
+    "type": "model",
     "name": "Gemini 1.5 Pro",
     "name_zh": "Gemini 1.5 Pro",
     "slug": "gemini-1-5-pro",
@@ -73,6 +89,22 @@
       "许可证": "商用闭源"
     },
     "description_zh": "Google 的多模态模型，以超长上下文著称，可一次处理大量文档、音视频内容。"
+  },
+  {
+    "type": "model",
+    "name": "Gemini 3.5 Flash",
+    "name_zh": "Gemini 3.5 Flash 模型",
+    "slug": "gemini-35-flash",
+    "aliases": [
+      "Computer use in Gemini 3.5 Flash"
+    ],
+    "attributes": {
+      "category": "model",
+      "confidence": "medium",
+      "reviewed_by": "codex-current-session",
+      "source_candidate_name": "Computer use in Gemini 3.5 Flash"
+    },
+    "description_zh": "Gemini 3.5 Flash 是 Gemini Flash 系列模型候选，采集标题提到 computer use 能力，适合作为模型词条继续跟踪。"
   },
   {
     "type": "model",
@@ -138,6 +170,22 @@
   },
   {
     "type": "model",
+    "name": "Krea 2",
+    "name_zh": "Krea 2 图像模型",
+    "slug": "krea-2",
+    "aliases": [
+      "Krea 2: SOTA open-weights 12B image model"
+    ],
+    "attributes": {
+      "category": "model",
+      "confidence": "medium",
+      "reviewed_by": "codex-current-session",
+      "source_candidate_name": "Krea 2: SOTA open-weights 12B image model"
+    },
+    "description_zh": "Krea 2 是一个 12B 级开放权重图像生成模型候选，适合作为 AI 图像模型词条跟踪。当前信息来自采集标题，后续需补充官方来源、许可证和能力细节。"
+  },
+  {
+    "type": "model",
     "name": "Llama 3.1",
     "name_zh": "Llama 3.1",
     "slug": "llama-3-1",
@@ -155,6 +203,22 @@
   },
   {
     "type": "model",
+    "name": "LongCat-2.0",
+    "name_zh": "LongCat-2.0 MoE 模型",
+    "slug": "longcat-20",
+    "aliases": [
+      "LongCat-2.0, a large-scale MoE model with 1.6T total and 48B Active"
+    ],
+    "attributes": {
+      "category": "model",
+      "confidence": "medium",
+      "reviewed_by": "codex-current-session",
+      "source_candidate_name": "LongCat-2.0, a large-scale MoE model with 1.6T total and 48B Active"
+    },
+    "description_zh": "LongCat-2.0 是一个大规模 MoE 模型候选，标题显示其总参数 1.6T、激活参数 48B，适合纳入模型词条跟踪。"
+  },
+  {
+    "type": "model",
     "name": "Mistral Large 2",
     "name_zh": "Mistral Large 2",
     "slug": "mistral-large-2",
@@ -167,6 +231,22 @@
       "许可证": "研究许可/开放权重"
     },
     "description_zh": "Mistral AI 的旗舰模型，强调多语言与代码能力，权重以研究许可形式开放。"
+  },
+  {
+    "type": "model",
+    "name": "NanoEuler",
+    "name_zh": "NanoEuler GPT-2 级模型",
+    "slug": "nanoeuler",
+    "aliases": [
+      "Show HN: NanoEuler – GPT-2 scale model in pure C/CUDA from scratch"
+    ],
+    "attributes": {
+      "category": "model",
+      "confidence": "medium",
+      "reviewed_by": "codex-current-session",
+      "source_candidate_name": "Show HN: NanoEuler – GPT-2 scale model in pure C/CUDA from scratch"
+    },
+    "description_zh": "NanoEuler 是一个用 C/CUDA 从零实现的 GPT-2 级模型候选，适合跟踪小模型实现与底层训练实践。"
   },
   {
     "type": "model",
@@ -215,6 +295,38 @@
       "许可证": "Apache-2.0(部分)"
     },
     "description_zh": "阿里巴巴通义千问开源系列，覆盖从小到大的多档位，多数尺寸以 Apache-2.0 开放，中文与代码能力强。"
+  },
+  {
+    "type": "tool",
+    "name": "AgentKits",
+    "name_zh": "AgentKits Agent 蓝图工具",
+    "slug": "agentkits",
+    "aliases": [
+      "AgentKits – 60 production-ready AI agent blueprints with guardrails"
+    ],
+    "attributes": {
+      "category": "tool",
+      "confidence": "medium",
+      "reviewed_by": "codex-current-session",
+      "source_candidate_name": "AgentKits – 60 production-ready AI agent blueprints with guardrails"
+    },
+    "description_zh": "AgentKits 是一个提供生产级 AI agent blueprints 与 guardrails 的工具候选，适合跟踪 Agent 模板化与工程化落地方向。"
+  },
+  {
+    "type": "tool",
+    "name": "Bash4LLM+",
+    "name_zh": "Bash4LLM+ LLM API 包装工具",
+    "slug": "bash4llm",
+    "aliases": [
+      "Show HN: Bash4LLM+ – A lightweight, dependency-free Bash wrapper for LLM APIs"
+    ],
+    "attributes": {
+      "category": "tool",
+      "confidence": "medium",
+      "reviewed_by": "codex-current-session",
+      "source_candidate_name": "Show HN: Bash4LLM+ – A lightweight, dependency-free Bash wrapper for LLM APIs"
+    },
+    "description_zh": "Bash4LLM+ 是一个轻量、无依赖的 Bash LLM API 包装工具候选，适合跟踪命令行 AI 工具生态。"
   },
   {
     "type": "tool",
@@ -323,6 +435,86 @@
   },
   {
     "type": "tool",
+    "name": "Google Paper Assistant",
+    "name_zh": "Google Paper Assistant 论文助手",
+    "slug": "google-paper-assistant",
+    "aliases": [
+      "Towards Automating Scientific Review with Google's Paper Assistant Tool"
+    ],
+    "attributes": {
+      "category": "tool",
+      "confidence": "medium",
+      "reviewed_by": "codex-current-session",
+      "source_candidate_name": "Towards Automating Scientific Review with Google's Paper Assistant Tool"
+    },
+    "description_zh": "Google Paper Assistant 是 Google 相关的论文辅助工具候选，适合跟踪科研阅读、论文评审自动化方向。"
+  },
+  {
+    "type": "tool",
+    "name": "Herdr",
+    "name_zh": "Herdr Agent 多路复用工具",
+    "slug": "herdr",
+    "aliases": [
+      "Herdr: Agent multiplexer that lives in your terminal"
+    ],
+    "attributes": {
+      "category": "tool",
+      "confidence": "medium",
+      "reviewed_by": "codex-current-session",
+      "source_candidate_name": "Herdr: Agent multiplexer that lives in your terminal"
+    },
+    "description_zh": "Herdr 是一个运行在终端里的 Agent multiplexer 候选，适合跟踪多 Agent 调度与终端工作流方向。"
+  },
+  {
+    "type": "tool",
+    "name": "KV-psi",
+    "name_zh": "KV-psi KV 缓存管理工具",
+    "slug": "kv-psi",
+    "aliases": [
+      "Show HN: KV-psi, using Linux PSI to to trim an LLM KV cache"
+    ],
+    "attributes": {
+      "category": "tool",
+      "confidence": "medium",
+      "reviewed_by": "codex-current-session",
+      "source_candidate_name": "Show HN: KV-psi, using Linux PSI to to trim an LLM KV cache"
+    },
+    "description_zh": "KV-psi 是一个利用 Linux PSI 信号修剪 LLM KV cache 的工具候选，适合跟踪推理性能与内存管理方向。"
+  },
+  {
+    "type": "tool",
+    "name": "lazycodex",
+    "name_zh": "lazycodex 代码库 Agent 工具",
+    "slug": "lazycodex",
+    "aliases": [
+      "code-yeongyu/lazycodex：The one and only agent harness for complex codebases. Project memory, planning, execution, and ve"
+    ],
+    "attributes": {
+      "category": "tool",
+      "confidence": "medium",
+      "reviewed_by": "codex-current-session",
+      "source_candidate_name": "code-yeongyu/lazycodex：The one and only agent harness for complex codebases. Project memory, planning, execution, and ve"
+    },
+    "description_zh": "lazycodex 是一个面向复杂代码库的 agent harness 候选，标题强调项目记忆、规划、执行和验证能力。"
+  },
+  {
+    "type": "tool",
+    "name": "Lore",
+    "name_zh": "Lore 决策记忆工具",
+    "slug": "lore",
+    "aliases": [
+      "Lore – give your coding agent the decisions your team made"
+    ],
+    "attributes": {
+      "category": "tool",
+      "confidence": "medium",
+      "reviewed_by": "codex-current-session",
+      "source_candidate_name": "Lore – give your coding agent the decisions your team made"
+    },
+    "description_zh": "Lore 是一个为 coding agent 提供团队决策上下文的工具候选，适合跟踪项目记忆与 AI 编码协作方向。"
+  },
+  {
+    "type": "tool",
     "name": "Milvus",
     "name_zh": "Milvus",
     "slug": "milvus",
@@ -347,6 +539,22 @@
       "许可证": "MIT"
     },
     "description_zh": "在本地一键运行开源大模型的工具，封装模型拉取、量化与本地 API，降低本地推理门槛。"
+  },
+  {
+    "type": "tool",
+    "name": "peerd",
+    "name_zh": "peerd 浏览器端 Agent 工具",
+    "slug": "peerd",
+    "aliases": [
+      "Show HN: peerd – AI agent harness that runs entirely in your browser"
+    ],
+    "attributes": {
+      "category": "tool",
+      "confidence": "medium",
+      "reviewed_by": "codex-current-session",
+      "source_candidate_name": "Show HN: peerd – AI agent harness that runs entirely in your browser"
+    },
+    "description_zh": "peerd 是一个声称可完全在浏览器中运行的 AI agent harness 工具候选，适合跟踪本地化、浏览器端 Agent 执行环境方向。"
   },
   {
     "type": "tool",
@@ -563,6 +771,22 @@
   },
   {
     "type": "framework",
+    "name": "Persona.js",
+    "name_zh": "Persona.js Agent UI 库",
+    "slug": "personajs",
+    "aliases": [
+      "Show HN: Persona.js – a vanilla-JS agent UI library with native WebMCP (MIT)"
+    ],
+    "attributes": {
+      "category": "framework",
+      "confidence": "medium",
+      "reviewed_by": "codex-current-session",
+      "source_candidate_name": "Show HN: Persona.js – a vanilla-JS agent UI library with native WebMCP (MIT)"
+    },
+    "description_zh": "Persona.js 是一个 vanilla JavaScript Agent UI 库候选，标题显示其支持原生 WebMCP，适合跟踪前端 Agent 交互组件方向。"
+  },
+  {
+    "type": "framework",
     "name": "Pydantic AI",
     "name_zh": "Pydantic AI",
     "slug": "pydantic-ai",
@@ -604,6 +828,22 @@
       "许可证": "Apache-2.0"
     },
     "description_zh": "Hugging Face 推出的轻量级 Agent 库，主打让模型直接写并执行代码来完成任务。"
+  },
+  {
+    "type": "framework",
+    "name": "Wayfinder Router",
+    "name_zh": "Wayfinder Router 查询路由器",
+    "slug": "wayfinder-router",
+    "aliases": [
+      "Wayfinder Router: deterministic routing of queries between local and hosted LLM"
+    ],
+    "attributes": {
+      "category": "framework",
+      "confidence": "medium",
+      "reviewed_by": "codex-current-session",
+      "source_candidate_name": "Wayfinder Router: deterministic routing of queries between local and hosted LLM"
+    },
+    "description_zh": "Wayfinder Router 是一个在本地与托管 LLM 之间做确定性查询路由的框架/工具候选，适合跟踪混合模型路由方向。"
   },
   {
     "type": "company",
