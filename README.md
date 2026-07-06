@@ -1,14 +1,14 @@
 # awesome-ai-agents-zh
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![entities](https://img.shields.io/badge/entities-68-blue)
+![entities](https://img.shields.io/badge/entities-73-blue)
 ![sync](https://img.shields.io/badge/updated-daily-brightgreen)
 
 > AI Agent / 大模型生态的**中文结构化情报库**：模型 · 工具 · 框架 · 公司，可检索、可对比、**自动追更**。
 > 
 > 📚 完整词条 / 每日动态 / 横向对比 → **[AI 智库 https://zhiku.songyuankun.top](https://zhiku.songyuankun.top)**　·　🤖 内容含 AI 辅助整理，每条附原文链接。
 
-本清单共收录 **68** 个实体，每日自动从 [AI 智库](https://zhiku.songyuankun.top) 同步。点击任意条目查看结构化词条（事实字段、版本时间线、关联动态）。
+本清单共收录 **73** 个实体，每日自动从 [AI 智库](https://zhiku.songyuankun.top) 同步。点击任意条目查看结构化词条（事实字段、版本时间线、关联动态）。
 
 ## 🔍 横向对比 / 选型
 
@@ -19,9 +19,9 @@
 
 ## 目录
 
-- [🧠 模型 Models](#models)（19）
+- [🧠 模型 Models](#models)（20）
 - [🧩 框架 Frameworks](#frameworks)（14）
-- [🛠️ 工具 Tools](#tools)（24）
+- [🛠️ 工具 Tools](#tools)（28）
 - [🏢 公司/机构 Companies](#companies)（11）
 
 ## <a id="models"></a>🧠 模型 Models
@@ -45,6 +45,7 @@
 - **[OpenAI o1](https://zhiku.songyuankun.top/e/openai-o1)** — OpenAI 的推理系列模型，回答前进行更长的内部思考，擅长数学、代码与复杂推理。　`OpenAI · 商用闭源`
 - **[Phi-3](https://zhiku.songyuankun.top/e/phi-3)** — 微软的小语言模型系列，以高质量合成数据训练，在小参数量下追求强推理能力。　`Microsoft · MIT`
 - **[通义千问 2.5 (Qwen2.5)](https://zhiku.songyuankun.top/e/qwen2-5)** — 阿里巴巴通义千问开源系列，覆盖从小到大的多档位，多数尺寸以 Apache-2.0 开放，中文与代码能力强。　`阿里巴巴 · Apache-2.0(部分)`
+- **[TabFM](https://zhiku.songyuankun.top/e/tabfm)** — Google Research 发布的面向表格数据的零样本基础模型，用于在少量或无任务特定训练数据场景下处理表格预测任务。
 
 ## <a id="frameworks"></a>🧩 框架 Frameworks
 
@@ -81,12 +82,16 @@
 - **[Lore 决策记忆工具 (Lore)](https://zhiku.songyuankun.top/e/lore)** — Lore 是一个为 coding agent 提供团队决策上下文的工具候选，适合跟踪项目记忆与 AI 编码协作方向。
 - **[Milvus](https://zhiku.songyuankun.top/e/milvus)** — 面向海量向量的开源数据库，分布式架构支持十亿级向量检索，由 Zilliz 主导。　`Zilliz · Apache-2.0`
 - **[Ollama](https://zhiku.songyuankun.top/e/ollama)** — 在本地一键运行开源大模型的工具，封装模型拉取、量化与本地 API，降低本地推理门槛。　`Ollama · MIT`
+- **[OpenWiki](https://zhiku.songyuankun.top/e/openwiki)** — LangChain AI 开源的 CLI 工具，用于为代码库生成和维护 Agent/开发者文档。
 - **[Perplexity](https://zhiku.songyuankun.top/e/perplexity)** — 以「带引用的回答」为核心的 AI 搜索产品，把检索与 LLM 总结结合，强调可溯源。　`Perplexity AI · 商用闭源`
 - **[Pinecone](https://zhiku.songyuankun.top/e/pinecone)** — 托管式向量数据库，主打开箱即用与弹性扩展，是 RAG 场景常用的商用方案。　`Pinecone · 商用闭源`
 - **[Qdrant](https://zhiku.songyuankun.top/e/qdrant)** — Rust 编写的开源向量数据库，强调性能与过滤检索，支持自托管与托管云。　`Qdrant · Apache-2.0`
+- **[Sidenote](https://zhiku.songyuankun.top/e/sidenote)** — 面向博客与文档页面的开发辅助工具，可在渲染页面上评论，并由 LLM 生成对应的 Git diff。
 - **[Weaviate](https://zhiku.songyuankun.top/e/weaviate)** — 开源向量数据库，内置向量化模块与混合检索，支持自托管与托管云。　`Weaviate · BSD-3`
+- **[ctx](https://zhiku.songyuankun.top/e/ctx)** — 本地检索 coding agent 历史记录的开发工具，帮助复用机器上既有的 Agent 会话上下文。
 - **[lazycodex 代码库 Agent 工具 (lazycodex)](https://zhiku.songyuankun.top/e/lazycodex)** — lazycodex 是一个面向复杂代码库的 agent harness 候选，标题强调项目记忆、规划、执行和验证能力。
 - **[peerd 浏览器端 Agent 工具 (peerd)](https://zhiku.songyuankun.top/e/peerd)** — peerd 是一个声称可完全在浏览器中运行的 AI agent harness 工具候选，适合跟踪本地化、浏览器端 Agent 执行环境方向。
+- **[smallcode](https://zhiku.songyuankun.top/e/smallcode)** — 面向小参数语言模型优化的 AI coding agent 项目，强调在较小活跃参数模型上完成代码生成任务。
 - **[v0](https://zhiku.songyuankun.top/e/v0)** — Vercel 的生成式 UI 工具，从自然语言或截图生成可用的前端组件代码。　`Vercel · 商用闭源`
 - **[vLLM](https://zhiku.songyuankun.top/e/vllm)** — 高吞吐 LLM 推理与服务引擎，以 PagedAttention 提升显存利用与并发，广泛用于生产部署。　`vLLM 社区 · Apache-2.0`
 
