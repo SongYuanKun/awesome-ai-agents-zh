@@ -297,6 +297,20 @@
     "description_zh": "阿里巴巴通义千问开源系列，覆盖从小到大的多档位，多数尺寸以 Apache-2.0 开放，中文与代码能力强。"
   },
   {
+    "type": "model",
+    "name": "TabFM",
+    "name_zh": "TabFM",
+    "slug": "tabfm",
+    "aliases": [],
+    "attributes": {
+      "domain": "tabular data",
+      "category": "foundation_model",
+      "source_url": "https://research.google/blog/introducing-tabfm-a-zero-shot-foundation-model-for-tabular-data/",
+      "source_name": "Hacker News"
+    },
+    "description_zh": "Google Research 发布的面向表格数据的零样本基础模型，用于在少量或无任务特定训练数据场景下处理表格预测任务。"
+  },
+  {
     "type": "tool",
     "name": "AgentKits",
     "name_zh": "AgentKits Agent 蓝图工具",
@@ -380,6 +394,19 @@
       "许可证": "Apache-2.0"
     },
     "description_zh": "开源的 IDE AI 助手，可接入任意模型，提供补全、对话与自定义工作流，强调可控与自托管。"
+  },
+  {
+    "type": "tool",
+    "name": "ctx",
+    "name_zh": "ctx",
+    "slug": "ctx",
+    "aliases": [],
+    "attributes": {
+      "category": "developer_tool",
+      "source_url": "https://github.com/ctxrs/ctx",
+      "source_name": "Hacker News"
+    },
+    "description_zh": "本地检索 coding agent 历史记录的开发工具，帮助复用机器上既有的 Agent 会话上下文。"
   },
   {
     "type": "tool",
@@ -542,6 +569,19 @@
   },
   {
     "type": "tool",
+    "name": "OpenWiki",
+    "name_zh": "OpenWiki",
+    "slug": "openwiki",
+    "aliases": [],
+    "attributes": {
+      "category": "developer_tool",
+      "source_url": "https://github.com/langchain-ai/openwiki",
+      "source_name": "Hacker News"
+    },
+    "description_zh": "LangChain AI 开源的 CLI 工具，用于为代码库生成和维护 Agent/开发者文档。"
+  },
+  {
+    "type": "tool",
     "name": "peerd",
     "name_zh": "peerd 浏览器端 Agent 工具",
     "slug": "peerd",
@@ -596,6 +636,32 @@
       "许可证": "Apache-2.0"
     },
     "description_zh": "Rust 编写的开源向量数据库，强调性能与过滤检索，支持自托管与托管云。"
+  },
+  {
+    "type": "tool",
+    "name": "Sidenote",
+    "name_zh": "Sidenote",
+    "slug": "sidenote",
+    "aliases": [],
+    "attributes": {
+      "category": "developer_tool",
+      "source_url": "https://github.com/bharadwaj-pendyala/sidenote",
+      "source_name": "Hacker News"
+    },
+    "description_zh": "面向博客与文档页面的开发辅助工具，可在渲染页面上评论，并由 LLM 生成对应的 Git diff。"
+  },
+  {
+    "type": "tool",
+    "name": "smallcode",
+    "name_zh": "smallcode",
+    "slug": "smallcode",
+    "aliases": [],
+    "attributes": {
+      "category": "coding_agent",
+      "source_url": "https://github.com/Doorman11991/smallcode",
+      "source_name": "GitHub"
+    },
+    "description_zh": "面向小参数语言模型优化的 AI coding agent 项目，强调在较小活跃参数模型上完成代码生成任务。"
   },
   {
     "type": "tool",
