@@ -86,6 +86,7 @@
 - **[Perplexity](https://zhiku.songyuankun.top/e/perplexity)** — 以「带引用的回答」为核心的 AI 搜索产品，把检索与 LLM 总结结合，强调可溯源。　`Perplexity AI · 商用闭源`
 - **[Pinecone](https://zhiku.songyuankun.top/e/pinecone)** — 托管式向量数据库，主打开箱即用与弹性扩展，是 RAG 场景常用的商用方案。　`Pinecone · 商用闭源`
 - **[Qdrant](https://zhiku.songyuankun.top/e/qdrant)** — Rust 编写的开源向量数据库，强调性能与过滤检索，支持自托管与托管云。　`Qdrant · Apache-2.0`
+- **[ReMynd](https://remyndai.com)** — macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 - **[Sidenote](https://zhiku.songyuankun.top/e/sidenote)** — 面向博客与文档页面的开发辅助工具，可在渲染页面上评论，并由 LLM 生成对应的 Git diff。
 - **[Weaviate](https://zhiku.songyuankun.top/e/weaviate)** — 开源向量数据库，内置向量化模块与混合检索，支持自托管与托管云。　`Weaviate · BSD-3`
 - **[ctx](https://zhiku.songyuankun.top/e/ctx)** — 本地检索 coding agent 历史记录的开发工具，帮助复用机器上既有的 Agent 会话上下文。
